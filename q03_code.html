@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q3 Code - IT 358 Assignment 03</title>
+    <style>
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            text-align: center;
+        }
+        nav {
+            background-color: #34495e;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 30px;
+        }
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+        }
+        nav li {
+            margin: 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 15px;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        nav a:hover {
+            background-color: #2980b9;
+        }
+        h1, h2, h3 {
+            color: #2c3e50;
+        }
+        pre {
+            background-color: #282c34;
+            color: #abb2bf;
+            padding: 20px;
+            border-radius: 6px;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+            line-height: 1.5;
+            margin: 20px 0;
+        }
+        .code-image {
+            width: 100%;
+            height: auto;
+            background-color: #eee;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 20px 0;
+            padding: 15px;
+            border: 1px dashed #999;
+            border-radius: 6px;
+        }
+        .code-image img {
+            max-width: 100%;
+            max-height: 500px;
+            object-fit: contain;
+        }
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 14px;
+            color: #7f8c8d;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #e74c3c;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Question 3 - Swift Code</h1>
+            <h2>IT 358 Assignment 03: Stefan T</h2>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="a03_Stefan.html">Home</a></li>
+                <li><a href="q01_code.html">Q1 Code</a></li>
+                <li><a href="q01_output.html">Q1 Output</a></li>
+                <li><a href="q02_code.html">Q2 Code</a></li>
+                <li><a href="q02_output.html">Q2 Output</a></li>
+                <li><a href="q03_code.html">Q3 Code</a></li>
+                <li><a href="q03_output.html">Q3 Output</a></li>
+                <li><a href="q04_code.html">Q4 Code</a></li>
+                <li><a href="q04_output.html">Q4 Output</a></li>
+                <li><a href="q05_code.html">Q5 Code</a></li>
+                <li><a href="q05_output.html">Q5 Output</a></li>
+                <li><a href="q06_code.html">Q6 Code</a></li>
+                <li><a href="q06_output.html">Q6 Output</a></li>
+                <li><a href="q07_code.html">Q7 Code</a></li>
+                <li><a href="q07_output.html">Q7 Output</a></li>
+            </ul>
+        </nav>
+        <main>
+            <h2>Swift Code Implementation</h2>
+            
+            <h3>main.swift</h3>
+            <pre><code>import Foundation
+
+print("IT 358 Assignment 03: Q03 Stefan T")
+print("Enter number of babies:")
+
+if let numberOfBabies = Int(readLine() ?? "") {
+    switch numberOfBabies {
+        case 1: print("Congratulations.")
+        case 2: print("Wow. Twins.")
+        case 3: print("Wow. Triplets.")
+        case 4, 5: print("Unbelieveable;\n\(numberOfBabies) babies.")
+        default: print("I don't believe you.")
+    }
+} else {
+    print("Invalid input. Please enter an integer.")
+}</code></pre>
+            
+            <div class="code-image">
+                <img src="codeImages/q03 Code.png" alt="Q3 Code Screenshot">
+            </div>
+
+            <a href="q03_output.html" class="question-links">View Output</a>
+        </main>
+
+       
+    </div>
+</body>
+</html>
